@@ -5,10 +5,10 @@ Hyper-Nostr is a distributed Nostr relay that aims to synchronize your relay sto
 ## Quick Start
 
 ```bash
-npx hyper-nostr 3000 nostr
+npx hyper-nostr 3338 nostr
 ```
 
-Where 3000 is the port
+Where 3338 is the port
 and nostr is the topic
 
 ## Output
