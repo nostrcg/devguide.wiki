@@ -1,6 +1,6 @@
 # Hyper-Nostr Relay
 
-[Hyper-Nostr](https://github.com/Ruulul/hyper-nostr) is a distributed Nostr relay that aims to synchronize your relay storage and real-time events using Hyperswarm, Autobase, and Hyperbeedee.
+[Hyper-Nostr](https://github.com/Ruulul/hyper-nostr) is a distributed Nostr relay that aims to synchronize your relay storage and real-time events using Hyperswarm, and Hyperbeedee.
 
 ## Quick Start
 
@@ -42,7 +42,6 @@ Hyper-Nostr Relay is a powerful tool that behaves as a public relay for the Nost
 The relay utilizes the following technologies:
 
 - [Hyperswarm](https://github.com/holepunchto/hyperswarm): A decentralized network for peer discovery and communication.
-- [Autobase](https://github.com/holepunchto/autobase): A system for linearizing databases.
 - [Hyperbeedee](https://github.com/Telios-org/hyperdeebee): A database loosely based on MongoDB.
 
 Additionally, the project leverages the [Hyper SDK](https://github.com/rangermauve/hyper-sdk) to abstract the management of hyperswarm and cores.
