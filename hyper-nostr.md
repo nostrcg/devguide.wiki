@@ -1,6 +1,6 @@
 # Hyper-Nostr Relay
 
-Hyper-Nostr is a distributed Nostr relay that aims to synchronize your relay storage and real-time events using Hyperswarm, Autobase, and Hyperbeedee.
+[Hyper-Nostr](https://github.com/Ruulul/hyper-nostr) is a distributed Nostr relay that aims to synchronize your relay storage and real-time events using Hyperswarm, Autobase, and Hyperbeedee.
 
 ## Quick Start
 
