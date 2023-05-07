@@ -17,18 +17,14 @@ As a community-driven initiative, we encourage the participation of developers, 
 Explore various Nostr client implementations, libraries, and user interfaces for different platforms and programming languages. Learn how to build your own Nostr-enabled applications and integrate Nostr functionality into existing projects.
 
 - [[Client Implementations]]
-- [Client Libraries](./Clients/Libraries.md)
-- [User Interfaces](./Clients/User-Interfaces.md)
 - [Tutorials and Guides](./Clients/Tutorials-and-Guides.md)
 
 ## Relays
 
 Discover Nostr relay implementations, tools, and best practices for deploying, configuring, and maintaining Nostr relays and related infrastructure.
 
-- [Server Implementations](./Servers/Implementations.md)
-- [Server Configuration](./Servers/Configuration.md)
-- [Deployment and Maintenance](./Servers/Deployment-and-Maintenance.md)
-- [Security Considerations](./Servers/Security-Considerations.md)
+- [[Relay Implementations]]
+- [Tutorials and Guides](./Clients/Tutorials-and-Guides.md)
 
 ## Testing
 
