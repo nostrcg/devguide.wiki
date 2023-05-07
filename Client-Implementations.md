@@ -13,9 +13,8 @@ Welcome to the Nostr Client Implementations Wiki! This page provides an overview
 
 ### Nostr iOS Client
 
-- **Damus**: [app](https://damus.io/)
-- **Repository**: [Damus](https://github.com/damus-io/damus)
-- **Description**: A twitter-like [nostr](https://github.com/nostr-protocol/nostr) client for iPhone, iPad and MacOS.
+- **Damus**: [app](https://damus.io/) | [repository](https://github.com/damus-io/damus)
+- **Description**: A Twitter-like [nostr](https://github.com/nostr-protocol/nostr) client for iPhone, iPad, and MacOS.
 
 ## Android
 
