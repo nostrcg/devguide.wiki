@@ -11,7 +11,7 @@ Once you have Websocat installed, you can start exploring its features. One of t
 For example, let's say you want to subscribe to a Nostr relay. Nostr is a decentralized, event-based messaging system built on top of the Hypercore Protocol. You can use the following command with Websocat to subscribe to a Nostr relay:
 
 ```
-echo '["REQ", "hyper", {}]' | websocat -n --ping-interval 20  ws://localhost:3338/nostr
+echo '["REQ", "hyper", {}]' | websocat -n --ping-interval 20  ws://localhost:3338
 ```
 
 In this command:
