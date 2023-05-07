@@ -38,10 +38,17 @@ Replace `your_subscription_id` with a unique identifier for your subscription.
 1. To publish a Nostr event, create a JSON-formatted message representing the event, for example:
 
 ```json
-["EVENT", {"id": "your_event_id", "kind": 0, "from": "your_public_key", "time": 1632847632, "content": "Hello, Nostr!"}]
-```
+{
+  "content": "hello world",
+  "created_at": 1683438945,
+  "id": "302944bc70fecbfefc88907a46d276d47c6446e7b34085f66318eee27a4577ca",
+  "kind": 1,
+  "pubkey": "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+  "sig": "f4756eb315fcad23613726c1bca3f328c763dd1d1031bb200f037441afc70e06a95d0c945f3064340d0d445c0c285373cc018dfb31c30ed784a4d884c9277e0b",
+  "tags": []
+}```
 
-Replace the placeholder values with the actual event data.
+Replace the placeholder values with the actual event data.  Additionally [NAK](https://nak.nostr.com/) can be used to generate test events.
 
 2. In the "Message" section, select "Text" and enter the JSON-formatted message.
 3. Click the "Send" button to publish the event.
