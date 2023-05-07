@@ -52,6 +52,7 @@ Explore real-world use cases and examples of Nostr-enabled applications and serv
 
 Access additional resources, including documentation, research papers, presentations, and community discussions related to the Nostr protocol and ecosystem.
 
+- [[Libraries]] Libraries for use with Nostr
 - [Official Nostr Documentation](./Other-Resources/Official-Documentation.md)
 - [Research Papers and Publications](./Other-Resources/Research-Papers-and-Publications.md)
 - [Presentations and Talks](./Other-Resources/Presentations-and-Talks.md)
