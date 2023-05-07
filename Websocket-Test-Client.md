@@ -46,7 +46,8 @@ Replace `your_subscription_id` with a unique identifier for your subscription.
   "pubkey": "79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
   "sig": "f4756eb315fcad23613726c1bca3f328c763dd1d1031bb200f037441afc70e06a95d0c945f3064340d0d445c0c285373cc018dfb31c30ed784a4d884c9277e0b",
   "tags": []
-}```
+}
+```
 
 Replace the placeholder values with the actual event data.  Additionally [NAK](https://nak.nostr.com/) can be used to generate test events.
 
