@@ -7,7 +7,6 @@ Welcome to the Nostr Client Implementations Wiki! This page provides an overview
 - [iOS](#ios)
 - [Android](#android)
 - [Web](#web)
-- [Cross-Platform](#cross-platform)
 - [Contributing](#contributing)
 
 ## iOS
@@ -15,27 +14,26 @@ Welcome to the Nostr Client Implementations Wiki! This page provides an overview
 ### Nostr iOS Client
 
 - **Damus**: [app](https://damus.io/)
-- **Repository** [Damus](https://github.com/damus-io/damus)
+- **Repository**: [Damus](https://github.com/damus-io/damus)
 - **Description**: A twitter-like [nostr](https://github.com/nostr-protocol/nostr) client for iPhone, iPad and MacOS.
 
 ## Android
 
-### Nostr Android Client
+### Nostr Android Clients
 
-- **Repository**: [https://github.com/example/nostr-android-client](https://github.com/example/nostr-android-client)
-- **Description**: A native Android client for Nostr, providing an intuitive user experience and deep integration with Android's notification and sharing system. Offers end-to-end encryption and a customizable theme to match your personal style.
+There are several Nostr clients available for Android. Here are some of them:
+
+- **Amethyst**: [app](https://github.com/vitorpamplona/amethyst) | [repository](https://github.com/vitorpamplona/amethyst)
+- **Nosky**: [app](https://github.com/KotlinGeekDev/Nosky) | [repository](https://github.com/KotlinGeekDev/Nosky)
+- **Nozzle**: [app](https://github.com/kaiwolfram/Nozzle) | [repository](https://github.com/kaiwolfram/Nozzle)
 
 ## Web
 
-### Nostr Web Client
+### Nostr Web Clients
 
-- **Repository**: [https://github.com/example/nostr-web-client](https://github.com/example/nostr-web-client)
-- **Description**: A responsive web client for Nostr that works across all modern browsers and devices. Offers a feature-rich user interface, real-time event updates, and the ability to easily import and export your event subscriptions.
-
-## Cross-Platform
-
-### Nostr Flutter Client
-
-- **Repository**: [https://github.com/example/nostr-flutter-client](https://github.com/example/nostr-flutter-client)
-- **Description**: A cross-platform Nostr client built using Flutter, offering a consistent user experience across iOS, Android, and Web. Features include customizable themes, real-time event notifications, and secure event signing.
+- **Iris**: [app](https://iris.to/) | [repository](https://github.com/irislib/iris-nextjs)
+- **Snort**: [repository](https://github.com/dtonon/nostr-webserver)
+- **Nostrgram**: [repository](https://github.com/vishalxl/Nostr-Clients-Features-List)
+- **Primal**: [repository](https://github.com/aljazceru/awesome-nostr)
+- **Hamstr**: [repository](https://github.com/steveppt9/nostr_client)
 
