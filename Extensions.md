@@ -38,4 +38,5 @@ Once you have installed the extension or application, you can start building web
 
 ## Testing
 
-- [Hello World](https://nostrapps.github.io/helloworld/hello.html)
+- [Hello World](https://nostrapps.github.io/helloworld/hello.html) Tests getPublicKey
+- [Encrypted Pastebin](https://nosdav.com/encryptedpastebin/) Tests signEvent, encrypt, decrypt
