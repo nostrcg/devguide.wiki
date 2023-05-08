@@ -49,9 +49,9 @@ Explore real-world use cases and examples of Nostr-enabled applications and serv
 Access additional resources, including documentation, research papers, presentations, and community discussions related to the Nostr protocol and ecosystem.
 
 - [[Libraries]] Libraries for use with Nostr
+- [[Extensions]] Extensions and testing
 - [Official Nostr Documentation](./Other-Resources/Official-Documentation.md)
 - [Research Papers and Publications](./Other-Resources/Research-Papers-and-Publications.md)
-- [Presentations and Talks](./Other-Resources/Presentations-and-Talks.md)
 - [Community Discussions and Forums](./Other-Resources/Community-Discussions-and-Forums.md)
 
 We invite you to join our community, contribute to the discussions, and help shape the future of Nostr. Together, we can build a more decentralized, inclusive, and empowering social web for all.
