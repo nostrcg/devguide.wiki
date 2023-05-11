@@ -1,0 +1,3 @@
+== Fields Found
+
+.mainEntity.following, .mainEntity.relay, .mainEntity.name, .mainEntity.about, .mainEntity.picture, .mainEntity.lud06, .mainEntity.lud16, .mainEntity.website, .mainEntity.display_name, .mainEntity.nip05, .mainEntity.banner, .mainEntity.username, .mainEntity.badges, .mainEntity.displayName, .mainEntity.reactions, .mainEntity.nip05valid, .mainEntity.identities, .mainEntity.webOfTrustScore
