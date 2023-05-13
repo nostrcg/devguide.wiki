@@ -29,6 +29,7 @@ The following browser extensions and applications have implemented NIP-07:
 - [Blockcore](https://www.blockcore.net/wallet) (Chrome and derivatives)
 - [Nos2x-fox](https://diegogurpegui.com/nos2x-fox/) (Firefox)
 - [Flamingo](https://www.getflamingo.org/) (Chrome and derivatives)
+- [AKA](https://github.com/neilck/aka-extension)
 
 ## Getting Started
 
