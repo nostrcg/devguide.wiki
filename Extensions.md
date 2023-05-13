@@ -30,6 +30,7 @@ The following browser extensions and applications have implemented NIP-07:
 - [Nos2x-fox](https://diegogurpegui.com/nos2x-fox/) (Firefox)
 - [Flamingo](https://www.getflamingo.org/) (Chrome and derivatives)
 - [AKA](https://github.com/neilck/aka-extension)
+- [Token Pocket](https://github.com/TP-Lab/key-generator)
 
 ## Getting Started
 
