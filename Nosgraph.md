@@ -33,8 +33,7 @@ Example response:
   "@context": "http://schema.org",
   "@type": "Person",
   "mainEntity": {
-    "@type": "Person",
-    "follows": ["nostr:pubkey:pubkey1", "nostr:pubkey:pubkey2", "nostr:pubkey:pubkey3"]
+    "following": ["nostr:pubkey:pubkey1", "nostr:pubkey:pubkey2", "nostr:pubkey:pubkey3"]
   }
 }
 ```
