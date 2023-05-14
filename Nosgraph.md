@@ -29,13 +29,11 @@ This will return a JSON object with the user's details, including their follower
 Example response:
 
 ```json
-{
-  "@context": "http://schema.org",
-  "@type": "Person",
-  "mainEntity": {
-    "following": ["nostr:pubkey:pubkey1", "nostr:pubkey:pubkey2", "nostr:pubkey:pubkey3"]
-  }
-}
+curl -X POST https://api.semisol.dev/nosgraph/v1/recommend -H "Content-Type: application/json" -d '{
+  "pubkey": "de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645",
+  "following": ["f728d9e6e7048358e70930f5ca64b097770d989ccd86854fe618eda9c8a38106","1907c92a96deaca8830b533fe0974e08ffa8e69ce51d8d53268ff9cd2b6c27af","c4eabae1be3cf657bc1855ee05e69de9f059cb7a059227168b80b89761cbc4e0"],
+  "exclude": []
+}'
 ```
 
 ### 2. Getting Recommendations
