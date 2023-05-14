@@ -77,6 +77,32 @@ Example response:
 
 The `recommendations` field contains an array of pairs, where each pair is a public key and a relevance score. The relevance score can be used to sort the recommendations.
 
+## Live Example
+
+Here's an example using `curl` and `jq` (a command-line JSON processor) that chains these two requests together. This assumes that you are on a Unix-like system such as Linux or macOS:
+
+```bash
+# Fetch followers
+followers=$(curl -s https://nostr.social/.well-known/nostr/pubkey/de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645/index.json | jq -r '.mainEntity.following[] | sub("nostr:pubkey:"; "")' | tr '\n' ',' | sed 's/,$//')
+
+# Get recommendations
+curl -X POST https://api.semisol.dev/nosgraph/v1/recommend \
+-H "Content-Type: application/json" \
+-d '{
+  "pubkey": "de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645",
+  "following": ["'"$followers"'"],
+  "exclude": []
+}'
+```
+
+The first command fetches the followers of the given user, extracts the public keys with `jq`, removes the `nostr:pubkey:` prefix, and turns the list of public keys into a comma-separated string.
+
+The second command sends a POST request to the recommendation API with the public key of the user and the list of followers.
+
+Please replace the public key with the actual public key you want to use.
+
+**Note:** This script assumes that `jq` is installed on your system. If you don't have `jq` installed, you can install it using your package manager (`apt-get install jq`, `brew install jq`, etc.).
+
 ## Conclusion
 
 That's it! Now you know how to fetch a user's followers and get recommendations for that user using NosGraph. Happy networking on the Nostr network!
