@@ -1,8 +1,8 @@
-# NosGraph: User Recommendation on Nostr Network
+# nosgraph User Recommendation on Nostr Network
 
 ## Introduction
 
-NosGraph is a recommendation service for the Nostr network. It allows users to get personalized recommendations based on who they follow. This wiki page guides you through the process of using the NosGraph service to get user recommendations.
+nosgraph is a recommendation service for the Nostr network. It allows users to get personalized recommendations based on who they follow. This wiki page guides you through the process of using the nosgraph service to get user recommendations.
 
 ## Prerequisites
 
@@ -181,4 +181,4 @@ Please replace the public key with the actual public key you want to use.
 
 ## Conclusion
 
-That's it! Now you know how to fetch a user's followers and get recommendations for that user using NosGraph. Happy networking on the Nostr network!
+That's it! Now you know how to fetch a user's followers and get recommendations for that user using nosgraph. Happy networking on the Nostr network!
