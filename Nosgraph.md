@@ -26,7 +26,7 @@ curl https://nostr.social/.well-known/nostr/pubkey/de7ecd1e2976a6adb2ffa5f4db81a
 
 This will return a JSON object with the user's details, including their followers. The followers can be found in the `mainEntity.follows` field. Each follower is represented as `nostr:pubkey:<pubkey>`.
 
-Example response:
+## Example response from nosgraph:
 
 ```json
 {
