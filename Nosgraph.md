@@ -29,11 +29,92 @@ This will return a JSON object with the user's details, including their follower
 Example response:
 
 ```json
-curl -X POST https://api.semisol.dev/nosgraph/v1/recommend -H "Content-Type: application/json" -d '{
-  "pubkey": "de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645",
-  "following": ["f728d9e6e7048358e70930f5ca64b097770d989ccd86854fe618eda9c8a38106","1907c92a96deaca8830b533fe0974e08ffa8e69ce51d8d53268ff9cd2b6c27af","c4eabae1be3cf657bc1855ee05e69de9f059cb7a059227168b80b89761cbc4e0"],
-  "exclude": []
-}'
+{
+  "license": "You may use this data under the CC BY-NC-ND 4.0 license. Contact hi at [this API's domain, just without api] for licensing",
+  "quality": 2.5,
+  "recommendations": [
+    [
+      "04ea4f8350f1562aa1d60dc070561f5bb8386a11d1a00570fd7440da210e1713",
+      99.99657498771462
+    ],
+    [
+      "9702521faeb9ca739322064d7acd01bd9b264a34e7d1b1ae5497594074f4a50f",
+      99.99544150585237
+    ],
+    [
+      "1247900e20c96383b277b66949dabe31675c409ce8387b06c43abc2f06c06c25",
+      99.99539532223616
+    ],
+    [
+      "f428971975cdb80d7c06e425309a6c1da3f35c4360c1f89f9895df9c1f80bfd3",
+      99.9951561443117
+    ],
+    [
+      "638384700918e6a472477045dbcc229362ac0e64a48d927c48af609a956b9348",
+      99.99487245066041
+    ],
+    [
+      "3e4d7867b8923ffca8349202d9c0e3a601bb021b720b5dc1bf548b5c868ea180",
+      99.99478523663952
+    ],
+    [
+      "3b9c6fff4412f638162c13bd0e4a14ebe02e60b7f7f10d6298df085be5d53aa7",
+      99.9947002847761
+    ],
+    [
+      "3da857d384e0e440f188a387215e256295e3f7d1ff76060c8c39db2231d8689b",
+      99.9946914283973
+    ],
+    [
+      "f1b1a67893df63873d008f940d13c716f36230367003c1701b388246a29ba86c",
+      99.99463120490411
+    ],
+    [
+      "0ab0fc3bc90939fd21db2ada417b0b7cad3b7b07f1a96d4ceb807892ddf913bd",
+      99.99456921602346
+    ],
+    [
+      "2b67a93f08f5d74ee506191768f54559428043d298c7386ebb2cd0b5863b7dbf",
+      99.99440761812778
+    ],
+    [
+      "32288b45803d6a2cf5226cdfa52e94c393c744a9775693f7bd2d7cb02ce90dc2",
+      99.99434178751288
+    ],
+    [
+      "c6b2cbf389e4d94746d01509ef81208cc5bad36ae39602a42745e6c4f7fc5077",
+      99.99432273628732
+    ],
+    [
+      "b52cc839ac79c6ebe09d5bf7136b15c4fe9188f04ad483d4c4e001c8e0492cc4",
+      99.99426053837429
+    ],
+    [
+      "7ab79bc0f4a89de7d4c3d4236189d986c9e19d3da30dd1e899e4441d9385ad99",
+      99.99422216704428
+    ],
+    [
+      "059d6b5d8d45ba8fb8be3573131114e0ac828e2558e7cc192f5b2ed9d68ea8a5",
+      99.99418147478659
+    ],
+    [
+      "29731c4be607c34e2d427f20f2e6afcd4f6fb588743fbf1a1c99c32cc4af2a08",
+      99.99417717595516
+    ],
+    [
+      "d6171a667a6198b75785c7d473ee4b43a94b9036aeebe05f8973ff5d01343a1c",
+      99.99407664152949
+    ],
+    [
+      "0a31839d2f40d0ed0c71068a12b90d0ccc282cfdcc90695c8af341bf4a7d36b8",
+      99.99395496099794
+    ],
+    [
+      "08b12391308d8ca5dd7208a3d40d4ea577455985ea8b18c36022f53d5940fc7a",
+      99.9939529356286
+    ]
+  ]
+}
 ```
 
 ### 2. Getting Recommendations
@@ -47,11 +128,9 @@ After fetching the followers, you can now get recommendations. To do this, make 
 Use the following cURL command to get recommendations:
 
 ```bash
-curl -X POST https://api.semisol.dev/nosgraph/v1/recommend \
--H "Content-Type: application/json" \
--d '{
+curl -X POST https://api.semisol.dev/nosgraph/v1/recommend -H "Content-Type: application/json" -d '{
   "pubkey": "de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645",
-  "following": ["pubkey1", "pubkey2", "pubkey3"],
+  "following": ["f728d9e6e7048358e70930f5ca64b097770d989ccd86854fe618eda9c8a38106","1907c92a96deaca8830b533fe0974e08ffa8e69ce51d8d53268ff9cd2b6c27af","c4eabae1be3cf657bc1855ee05e69de9f059cb7a059227168b80b89761cbc4e0"],
   "exclude": []
 }'
 ```
