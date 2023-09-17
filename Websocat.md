@@ -11,15 +11,20 @@ Once you have Websocat installed, you can start exploring its features. One of t
 For example, let's say you want to subscribe to a Nostr relay. Nostr is a decentralized, event-based messaging system built on top of the Hypercore Protocol. You can use the following command with Websocat to subscribe to a Nostr relay:
 
 ```
-echo '["REQ", "hyper", {}]' | websocat -n --ping-interval 20  ws://localhost:3338
+echo '["REQ", "x", {}]' | websocat -n --ping-interval 20  ws://localhost:3338
 ```
 
 In this command:
 
-- `echo '["REQ", "hyper", {}]'` prepares the subscription request message for the Nostr relay.
+- `echo '["REQ", "x", {}]'` prepares the subscription request message for the Nostr relay.
 - `websocat -n --ping-interval 20 ws://localhost:3338/nostr` establishes a WebSocket connection to the Nostr relay running on `localhost` at port `3338`.
   - `-n` flag tells Websocat to use line-based I/O mode.
   - `--ping-interval 20` flag sets the ping interval to 20 seconds to keep the connection alive.
 
 Once you run this command, you will be subscribed to the Nostr relay, and you'll start receiving messages in your terminal. You can interact with the relay and experiment with different commands to learn more about Nostr and WebSockets.
 
+## Adding kinds and authors arrays
+
+```bash
+echo '["REQ", "x", {"kinds":[33334], "authors": ["64401c0577261886bff71b49f22fb35225268f27313fb5af7d5eda7934574746"]}]' | websocat -n --ping-interval 20  ws://localhost:3338 
+```
