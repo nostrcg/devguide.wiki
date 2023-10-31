@@ -14,6 +14,7 @@
 ### Others
 
 - https://www.linode.com/
+- https://www.kamatera.com/products/cloud-servers/
 - https://www.digitalocean.com/
 - https://www.hostinger.com/vps-hosting
 - https://www.interserver.net/vps/
