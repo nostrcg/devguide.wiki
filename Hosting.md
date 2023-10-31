@@ -8,6 +8,7 @@
 - https://www.vultr.com/
 - https://www.interserver.net/vps/
 - https://www.netcup.eu/vserver/vps.php
+- https://www.kimsufi.com/en/
 
 ### Others
 
