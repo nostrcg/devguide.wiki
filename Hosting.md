@@ -18,6 +18,7 @@
 - https://www.digitalocean.com/
 - https://www.hostinger.com/vps-hosting
 - https://www.interserver.net/vps/
+- https://www.interserver.net/vps/
 
 ### Possibly unreliable
 
