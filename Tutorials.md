@@ -5,6 +5,10 @@ pip install nostr-relay
 nostr-relay serve
 ```
 
+## Strfry Usage
+
+- https://github.com/hoytech/strfry#usage
+
 ## Nostream Quick Start
 
 - https://github.com/Cameri/nostream#quick-start-docker-compose
