@@ -7,6 +7,7 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 - [TypeScript](#typescript)
 - [JavaScript/Node.js](#javascript-nodejs)
 - [Rust](#rust)
+- [Ruby](#ruby)
 - [Python](#python)
 - [Contributing](#contributing)
 
@@ -38,6 +39,15 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 
 - **Description**: A self-contained nostr relay Written in Rust.
 - **Repository**: [nostr-rs-relay](https://docs.rs/nostr-rs-relay/latest/nostr_rs_relay/)
+
+
+## Rust
+
+### saltivka
+
+- **Description**: A self-contained nostr relay Written in Ruby.
+- **Repository**: [saltivka](https://github.com/viktorvsk/saltivka)
+
 
 ## Python
 
