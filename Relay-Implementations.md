@@ -4,10 +4,10 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 ## Table of Contents
 
-- [Python](#python)
 - [Rust](#rust)
 - [TypeScript](#typescript)
 - [JavaScript/Node.js](#javascript-nodejs)
+- [Python](#python)
 - [Contributing](#contributing)
 
 
