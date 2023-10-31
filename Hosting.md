@@ -18,3 +18,7 @@
 ### Possibly unreliable
 
 - https://www.scaleway.com/en/
+
+### Articles
+
+- https://googiehost.com/blog/best-storage-vps-hosting/
