@@ -4,19 +4,13 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 ## Table of Contents
 
-- [JavaScript/Node.js](#javascript-nodejs)
 - [Python](#python)
 - [Rust](#rust)
 - [TypeScript](#typescript)
+- [JavaScript/Node.js](#javascript-nodejs)
 - [Contributing](#contributing)
 
 ## JavaScript/Node.js
-
-### Fonstr
-
-- **Package**: [fonstr](https://www.npmjs.com/package/fonstr)
-- **Repository**: [fonstr](https://github.com/nostrapps/fonstr)
-- **Description**: A simple and efficient Nostr relay server implemented using Fastify and WebSockets.
 
 ## Python
 
@@ -48,6 +42,14 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 - **Description**: A Nostr relay implemented over a protocol extension called "yesstr", which is primarily designed for relay-to-relay communication but could also be used by sophisticated clients.
 - **Repository**: [Strfry](https://github.com/example/strfry)
+
+### Fonstr
+
+- **Package**: [fonstr](https://www.npmjs.com/package/fonstr)
+- **Repository**: [fonstr](https://github.com/nostrapps/fonstr)
+- **Description**: A simple and efficient Nostr relay server implemented using Fastify and WebSockets.
+
+Fonstr is an experimental relay designed to run on phone and should be used for testing purposes only.
 
 ## Contributing
 
