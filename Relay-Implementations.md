@@ -41,7 +41,7 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 - **Repository**: [nostr-rs-relay](https://docs.rs/nostr-rs-relay/latest/nostr_rs_relay/)
 
 
-## Rust
+## Ruby
 
 ### saltivka
 
