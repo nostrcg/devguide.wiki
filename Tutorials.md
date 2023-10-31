@@ -5,6 +5,10 @@ pip install nostr-relay
 nostr-relay serve
 ```
 
+## Nostream Quick Start
+
+- https://github.com/Cameri/nostream#quick-start-docker-compose
+
 ## Run a test relay with fonstr
 
 ```bash
