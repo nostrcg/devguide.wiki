@@ -9,6 +9,7 @@
 - https://www.interserver.net/vps/
 - https://www.netcup.eu/vserver/vps.php
 - https://www.kimsufi.com/en/
+- https://cloudfanatic.net/
 
 ### Others
 
