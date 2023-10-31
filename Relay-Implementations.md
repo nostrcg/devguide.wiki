@@ -39,7 +39,7 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 
 ## Rust
 
-### nost-rs-rlay
+### nost-rs-relay
 
 - **Description**: A self-contained nostr relay Written in Rust.
 - **Repository**: [nostr-rs-relay](https://docs.rs/nostr-rs-relay/latest/nostr_rs_relay/)
