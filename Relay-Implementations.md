@@ -11,6 +11,9 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 - [Python](#python)
 - [Contributing](#contributing)
 
+![image](https://github.com/nostrcg/devguide/assets/65864/629c51bd-9492-4905-9d5a-c0c3eec47dc9)
+
+
 ## TypeScript
 
 ### Nostream
