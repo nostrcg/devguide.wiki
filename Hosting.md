@@ -4,6 +4,7 @@
 
 - https://www.hetzner.com/
 - https://contabo.com/en/vps/
+- https://www.ovhcloud.com/
 
 ### Possibly unreliable
 
