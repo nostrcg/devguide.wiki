@@ -5,6 +5,15 @@
 - https://www.hetzner.com/
 - https://contabo.com/en/vps/
 - https://www.ovhcloud.com/
+- https://www.vultr.com/
+- https://www.interserver.net/vps/
+
+### Others
+
+- https://www.linode.com/
+- https://www.digitalocean.com/
+- https://www.hostinger.com/vps-hosting
+- https://www.interserver.net/vps/
 
 ### Possibly unreliable
 
