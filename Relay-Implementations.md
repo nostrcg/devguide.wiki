@@ -63,6 +63,7 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 
 ## Links
 
+- https://nostr.how/en/relays
 - https://nostr.com/relays/implementations
 - [[Tutorials]]
 
