@@ -4,24 +4,11 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 ## Table of Contents
 
-- [Rust](#rust)
 - [TypeScript](#typescript)
 - [JavaScript/Node.js](#javascript-nodejs)
+- [Rust](#rust)
 - [Python](#python)
 - [Contributing](#contributing)
-
-
-### Relayer Basic
-
-- **Description**: A simple relay based on relayer backed by Postgres.
-- **Repository**: [Relayer Basic](https://github.com/example/relayer-basic)
-
-## Rust
-
-### Servus
-
-- **Description**: A self-contained, single executable, CMS/blogging engine reminiscent of Jekyll which also acts as a personal Nostr relay for your blog posts. Written in Rust.
-- **Repository**: [Servus](https://github.com/example/servus)
 
 ## TypeScript
 
@@ -44,6 +31,13 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 - **Description**: A simple and efficient Nostr relay server implemented using Fastify and WebSockets.
 
 Fonstr is an experimental relay designed to run on phone and should be used for testing purposes only.
+
+## Rust
+
+### nost-rs-rlay
+
+- **Description**: A self-contained nostr relay Written in Rust.
+- **Repository**: [nostr-rs-relay](https://docs.rs/nostr-rs-relay/latest/nostr_rs_relay/)
 
 ## Python
 
