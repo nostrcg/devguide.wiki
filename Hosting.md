@@ -27,3 +27,4 @@
 ### Articles
 
 - https://googiehost.com/blog/best-storage-vps-hosting/
+- https://free-for.dev/#/
