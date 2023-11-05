@@ -14,6 +14,12 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 ![image](https://github.com/nostrcg/devguide/assets/65864/629c51bd-9492-4905-9d5a-c0c3eec47dc9)
 
+## C++
+
+### Strfry
+
+- **Description**: A Nostr relay implemented over a protocol extension called "yesstr", which is primarily designed for relay-to-relay communication but could also be used by sophisticated clients.
+- **Repository**: [Strfry](https://github.com/hoytech/strfry)
 
 ## TypeScript
 
@@ -21,11 +27,6 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 
 - **Description**: A Nostr relay written in TypeScript. This implementation is production-ready.
 - **Repository**: [Nostream](https://github.com/Cameri/nostream)
-
-### Strfry
-
-- **Description**: A Nostr relay implemented over a protocol extension called "yesstr", which is primarily designed for relay-to-relay communication but could also be used by sophisticated clients.
-- **Repository**: [Strfry](https://github.com/hoytech/strfry)
 
 ## JavaScript/Node.js
 
