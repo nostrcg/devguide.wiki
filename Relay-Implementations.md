@@ -20,12 +20,12 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 ### Nostream
 
 - **Description**: A Nostr relay written in TypeScript. This implementation is production-ready.
-- **Repository**: [Nostream](https://github.com/example/nostream)
+- **Repository**: [Nostream](https://github.com/Cameri/nostream)
 
 ### Strfry
 
 - **Description**: A Nostr relay implemented over a protocol extension called "yesstr", which is primarily designed for relay-to-relay communication but could also be used by sophisticated clients.
-- **Repository**: [Strfry](https://github.com/example/strfry)
+- **Repository**: [Strfry](https://github.com/hoytech/strfry)
 
 ## JavaScript/Node.js
 
@@ -58,7 +58,7 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 ### PyRelay
 
 - **Description**: A Python implementation of a Nostr relay using asyncio.
-- **Repository**: [PyRelay](https://github.com/example/pyrelay)
+- **Repository**: [PyRelay](https://github.com/johnny423/pyrelay)
 
 
 ## Links
