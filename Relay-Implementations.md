@@ -61,6 +61,9 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 - **Description**: A Python implementation of a Nostr relay using asyncio.
 - **Repository**: [PyRelay](https://github.com/johnny423/pyrelay)
 
+### Others
+
+- [[hyper-nostr]]
 
 ## Links
 
