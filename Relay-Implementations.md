@@ -71,6 +71,7 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 - https://nostr.com/relays/implementations
 - https://next.nostr.watch/relays/find
 - https://nostrudel.ninja/#/relays
+- [List of relays - petrkr](https://nostr.petrkr.net/relays.htm)
 - [[Tutorials]]
 
 ## Contributing
