@@ -28,3 +28,9 @@ Once you run this command, you will be subscribed to the Nostr relay, and you'll
 ```bash
 echo '["REQ", "x", {"kinds":[33334], "authors": ["64401c0577261886bff71b49f22fb35225268f27313fb5af7d5eda7934574746"]}]' | websocat -n --ping-interval 20  ws://localhost:3338 
 ```
+
+## script to get profile from a file of relays
+
+```
+for i in $( cat relays.txt ) ; do echo '["REQ", "x", {"kinds":[0], "authors": ["de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645"]}]' | timeout 2 websocat -n --ping-interval 20 $i | tee results.txt ; echo $i ; sleep 1 ; done
+```
