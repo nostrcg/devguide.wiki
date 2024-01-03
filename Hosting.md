@@ -19,6 +19,9 @@
 - https://www.hostinger.com/vps-hosting
 - https://www.interserver.net/vps/
 
+### Bitcoin payments supported
+- https://bitcoin-vps.com/
+
 ### Possibly unreliable
 
 - https://www.scaleway.com/en/
