@@ -21,6 +21,11 @@ Welcome to the Nostr Relays Wiki! This page provides an overview of various Nost
 - **Description**: A Nostr relay implemented over a protocol extension called "yesstr", which is primarily designed for relay-to-relay communication but could also be used by sophisticated clients.
 - **Repository**: [Strfry](https://github.com/hoytech/strfry)
 
+### cagliostr
+
+- **Descriptin**: High performance Nostr Relay written in C++, sqlite3
+- **Repository**: [cagliostr](https://github.com/mattn/cagliostr)
+
 ## TypeScript
 
 ### Nostream
