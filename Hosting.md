@@ -30,3 +30,8 @@
 
 - https://googiehost.com/blog/best-storage-vps-hosting/
 - https://free-for.dev/#/
+
+
+## Comparisons
+
+- Cloud Egress Costs https://getdeploying.com/reference/data-egress
