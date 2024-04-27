@@ -8,4 +8,6 @@ jq '.[] | select(type == "object" and has("content")) | .content'
 
 # get profile from a relay
 
+```bash
 echo '["REQ", "x", {"kinds":[0,2,10002], "authors": ["de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645"]}]' | timeout 2 websocat -n --ping-interval 20 <RELAY>
+```
