@@ -16,6 +16,11 @@ nostr-relay serve
 ## nostr-rs-relay
 
 ```bash
+docker pull scsibug/nostr-rs-relay
+docker run -p 4445:8080 scsibug/nostr-rs-relay
+```
+
+```bash
 $ docker run -it -p 7000:8080 \
   --mount src=$(pwd)/config.toml,target=/usr/src/app/config.toml,type=bind \
   --mount src=$(pwd)/data,target=/usr/src/app/db,type=bind \
