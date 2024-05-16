@@ -33,6 +33,10 @@ $ docker run -it -p 7000:8080 \
 npx fonstr
 ```
 
+## Syncing relays with NAK
+
+- https://habla.news/u/alex@gleasonator.dev/nak-sync
+
 ## Other guides
 
 - https://andreneves.xyz/p/set-up-a-nostr-relay-server-in-under
