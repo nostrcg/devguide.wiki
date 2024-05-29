@@ -34,4 +34,5 @@
 
 ## Comparisons
 
+- Server Hunter https://www.serverhunter.com/
 - Cloud Egress Costs https://getdeploying.com/reference/data-egress
