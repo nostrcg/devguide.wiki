@@ -21,5 +21,10 @@ time for i in $(curl https://api.nostr.watch/v1/online | jq -r '.[]') ; do nak e
 ## firehose (use sparingly)
 
 ```bash
-echo '["REQ", "x", {"kinds":[1], "limit": 0}]' | websocat -n --ping-interval 20 wss://relay.damus.io | while read -r line ; do echo $line | jq -r '.[2].pubkey' ; echo $line | jq '.[2].content' ; echo ; done
+echo '["REQ", "x", {"kinds":[1], "limit": 0}]' | websocat -n --ping-interval 20 wss://relay.damus.io | while read -r line
+  do     echo $line | jq -r '.[2].pubkey'
+  content=$(echo $line | jq  '.[2].content') echo -e "$content";     
+  echo; 
+done
+
 ```
