@@ -41,3 +41,4 @@ npx fonstr
 
 - https://andreneves.xyz/p/set-up-a-nostr-relay-server-in-under
 - https://andreneves.xyz/p/how-to-setup-a-paid-nostr-relay
+- https://relayrunner.org/relay/install/
