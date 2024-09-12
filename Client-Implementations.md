@@ -35,4 +35,5 @@ There are several Nostr clients available for Android. Here are some of them:
 - **Nostrgram**: [repository](https://github.com/vishalxl/Nostr-Clients-Features-List)
 - **Primal**: [repository](https://github.com/aljazceru/awesome-nostr)
 - **Hamstr**: [repository](https://github.com/steveppt9/nostr_client)
+- **Oddbean**: [app](https://oddbean.com/)
 
