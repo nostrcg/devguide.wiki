@@ -34,3 +34,9 @@ echo '["REQ", "x", {"kinds":[33334], "authors": ["64401c0577261886bff71b49f22fb3
 ```
 for i in $( cat relays.txt ) ; do echo '["REQ", "x", {"kinds":[0], "authors": ["de7ecd1e2976a6adb2ffa5f4db81a7d812c8bb6698aa00dcf1e76adb55efd645"]}]' | timeout 2 websocat -n --ping-interval 20 $i | tee results.txt ; echo $i ; sleep 1 ; done
 ```
+
+## ping a relay
+
+```bash
+websocat -k -v wss://relay.damus.io/ --ping-interval 5
+```
