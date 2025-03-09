@@ -50,6 +50,9 @@ Fonstr is an experimental relay designed to run on phone and should be used for 
 - **Description**: A self-contained nostr relay Written in Rust.
 - **Repository**: [nostr-rs-relay](https://docs.rs/nostr-rs-relay/latest/nostr_rs_relay/)
 
+### chorus
+- **Description**: Chorus is a nostr relay.
+- **Repository**: [chorus](https://github.com/mikedilger/chorus)
 
 ## Ruby
 
