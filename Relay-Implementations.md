@@ -41,7 +41,7 @@ Production relays, plus two dev/test relays at the end of the table. Status is t
 | [nosflare](https://github.com/Spl0itable/nosflare)<br><sub>JavaScript · Durable Objects + D1</sub> | 🟢 Jun 2026 | Serverless relay on Cloudflare Workers. |
 | [NNostr](https://github.com/Kukks/NNostr)<br><sub>C# · Postgres</sub> | 🟢 | .NET relay and client library. |
 | [nak serve](NAK)<br><sub>Go · memory</sub> | 🟢 v0.21.2 | Dev/test relay. Add `--negentropy`, `--blossom` or `--grasp` ([GRASP](Glossary)). |
-| [fonstr](fonstr)<br><sub>JavaScript · memory</sub> | 🟢 0.0.25 | Dev/test relay via `npx`, 1,000 events in memory. Not NIP-11 compliant in 0.0.25. For Android, use [Citrine](#personal-and-community-relays). |
+| [fonstr](fonstr)<br><sub>JavaScript · memory</sub> | 🟢 0.0.26 | Dev/test relay via `npx`, 1,000 events in memory by default. For Android, use [Citrine](#personal-and-community-relays). |
 
 ## 🧱 Frameworks: build your own relay
 

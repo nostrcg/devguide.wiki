@@ -1,13 +1,13 @@
 ![fonstr: a relay in one command](https://raw.githubusercontent.com/wiki/nostrcg/devguide/images/hdr-fonstr.svg)
 
-[fonstr](https://github.com/nostrapps/fonstr) is a small dev/test relay: one `npx` command starts a Nostr relay plus a static web server. It is pure JavaScript, needs only Node.js 18+, and runs on Linux, macOS, Windows and Android (Termux). Events are kept in memory (1,000 max) and NIP-11 is served only at a non-standard path, so use it for local development and tests, not as a public or personal relay. For a full relay, see [Relay software](Relay-Implementations); for a relay on an Android phone, use Citrine.
+[fonstr](https://github.com/nostrapps/fonstr) is a small dev/test relay: one `npx` command starts a Nostr relay plus a static web server. It's pure JavaScript, needs only Node.js 18+, and runs on Linux, macOS, Windows and Android (Termux). Events are kept in memory (1,000 by default), so use it for local development, tests and experiments, not as a durable public relay. For a full relay, see [Relay software](Relay-Implementations). For a relay on an Android phone, Citrine is the better fit.
 
 | | |
 |---|---|
-| **Version** | npm `fonstr` 0.0.25 (May 2026) |
-| **Engine** | [JavaScriptSolidServer](https://github.com/JavaScriptSolidServer/JavaScriptSolidServer) 0.0.186 with its Nostr relay enabled |
-| **NIPs** | NIP-01. NIP-11 only at the non-standard `/relay/info` path (see below). |
-| **Status** | 🟢 0.0.25, May 2026 |
+| **Version** | npm `fonstr` 0.0.26 (Oct 2026) |
+| **Engine** | [JavaScriptSolidServer](https://github.com/JavaScriptSolidServer/JavaScriptSolidServer) 0.0.224+, with its Nostr relay enabled |
+| **NIPs** | NIP-01, NIP-11 (at the relay URL, and at `/relay/info`) |
+| **Status** | 🟢 0.0.26, Oct 2026 |
 
 🟢 active (commit or release in the last ~6 months) · 🟡 quiet (6–12 months) · 🔴 archived, dead or unmaintained · checked Oct 2026
 
@@ -18,50 +18,54 @@
 # web root at http://localhost:4444
 npx fonstr
 
-# different port (positional argument)
-npx fonstr 8080
+# a different port and data directory
+npx fonstr --port 8080 --root ./data
 ```
 
-Environment variables work too:
+The bare form `npx fonstr 8080` and the variables `PORT` and `DATA_ROOT` work too.
 
-```bash
-PORT=4457 DATA_ROOT=./data2 npx fonstr
-```
-
-It listens on all interfaces (`0.0.0.0`), not only localhost. Firewall the port if you are on a shared network.
+It listens on `127.0.0.1` only. To reach it from other devices, such as a phone relay used from a laptop, add `--host 0.0.0.0`, and firewall the port on shared networks.
 
 What goes where:
 
-- **Events** are held in memory, capped at 1,000 (`--nostr-max-events` in `npx fonstr --help`). Restarting the relay loses them.
-- **Files**: on first run it creates `./fonstr-data/` with a default `index.html`. Your landing page and static files go there, and they stay on disk.
-
-> [!WARNING]
-> In 0.0.25 the README's `--port 8080` form fails with `error: option '-p, --port <number>' argument missing` (and `--root ./data` with `error: option '-r, --root <path>' argument missing`). The wrapper passes flags through to the server but drops their values. Use the positional port and `PORT` / `DATA_ROOT` instead.
+- **Events** are held in memory, 1,000 by default (`--nostr-max-events 5000` raises it). Restarting the relay loses them.
+- **Files:** on first run it creates `./fonstr-data/` with a default `index.html`. Your landing page and static files go there, and they stay on disk.
 
 ## 🧪 Check it works
 
-Tested Oct 2026 with fonstr 0.0.25 and nak v0.21.2:
+Tested Oct 2026 with fonstr 0.0.26 and nak v0.21.2:
 
 ```bash
-# NIP-11 relay info (non-standard path)
-curl -s http://localhost:4444/relay/info
+# NIP-11 relay info
+nak relay ws://localhost:4444/relay
 
 # publish a note and read it back
 nak event -c "hello fonstr" ws://localhost:4444/relay
 nak req -k 1 -l 5 ws://localhost:4444/relay
 ```
 
-> [!WARNING]
-> **fonstr is not NIP-11 compliant.** NIP-11 serves the info document at the relay URL itself when the request has `Accept: application/nostr+json`. fonstr 0.0.25 answers that request with **404**. Only `GET /relay/info` returns the document. So `nak relay`, monitors such as nostr.watch, and clients will not see its name or supported NIPs. A [reverse proxy](Reverse-Proxy) `Accept` matcher does not fix this, because the relay itself has no handler at `/relay`.
-
 ## 🧰 Options
 
-`npx fonstr --help` prints the underlying JavaScriptSolidServer `start` options. fonstr always adds `--nostr --single-user --no-idp`. Flags without a value pass straight through, but fonstr's own flags still apply: in our test, `npx fonstr 4444 --multiuser` started fine and still ran in single-user mode.
+fonstr handles `--port`, `--root` and `--host`, and passes every other option, with its value, to JavaScriptSolidServer. `npx fonstr --help` lists them all. The useful ones:
 
-The other JavaScriptSolidServer options are listed in `npx fonstr --help`; they are not covered here. For TLS, put a [reverse proxy](Reverse-Proxy) in front of `localhost:4444`.
+```bash
+# listen on all interfaces
+npx fonstr --host 0.0.0.0
+
+# TLS without a proxy (wss://)
+npx fonstr 443 --host 0.0.0.0 --ssl-key privkey.pem --ssl-cert fullchain.pem
+
+# keep more events in memory
+npx fonstr --nostr-max-events 5000
+
+# multi-user mode instead of the default single-user pod
+npx fonstr --multi-user
+```
+
+For a public relay, a [reverse proxy](Reverse-Proxy) in front of `localhost:4444` is usually simpler than `--ssl-key`.
 
 > [!TIP]
-> Stop it with Ctrl+C. If you started it in the background, `npx` runs the server as a child `node … jss.js start` process. Killing only the `npx` process leaves that child running, so stop both.
+> Stop it with Ctrl+C. If you started it in the background, killing the `npx` process leaves the server running, because npx doesn't pass the signal on. Stop the `node … jss.js start` process too, or run `node node_modules/fonstr/index.js` after `npm i fonstr`, which does forward it.
 
 ## 📚 Links
 

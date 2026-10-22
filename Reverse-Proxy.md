@@ -83,7 +83,7 @@ relay.example.com {
 }
 ```
 
-The `@nip11` matcher only helps relays that answer NIP-11 at their WebSocket URL. [fonstr](fonstr) 0.0.25 does not (it serves the document only at `/relay/info`), so proxying it this way still returns 404.
+The `@nip11` matcher only helps relays that answer NIP-11 at their WebSocket URL, which most do (fonstr from 0.0.26).
 
 ## HAProxy
 

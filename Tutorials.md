@@ -17,8 +17,7 @@ nak serve
 
 Install, flags and more examples: [nak](NAK).
 
-On Node.js, `npx fonstr` is a similar in-memory dev relay at `ws://localhost:4444/relay` (1,000 events max, NIP-11 only at `/relay/info`).
-Use the positional port (`npx fonstr 8080`), not `--port`. Details: [fonstr](fonstr).
+On Node.js, `npx fonstr` is a similar in-memory dev relay at `ws://localhost:4444/relay` (1,000 events by default). Details: [fonstr](fonstr).
 
 ## 🖥️ Public relays
 
