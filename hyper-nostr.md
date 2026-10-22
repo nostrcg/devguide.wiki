@@ -1,93 +1,25 @@
-# Hyper-Nostr Relay
+![hyper-nostr: a P2P relay (archived)](https://raw.githubusercontent.com/wiki/nostrcg/devguide/images/hdr-hyper-nostr.svg)
 
-[Hyper-Nostr](https://github.com/Ruulul/hyper-nostr) is a distributed Nostr relay that aims to synchronize your relay storage and real-time events using Hyperswarm, and Hyperbeedee.  Read a more detailed introduction [here](https://blogstack.io/naddr1qqyxzv34xg6kzep3qy28wumn8ghj7un9d3shjtnyv9kh2uewd9hsygx4ksg8gqh23g3hr8uv0lzhul4t5679fe7zmf3t8ycqyp7p26tc7ypsgqqqw4rs3zmjue).
+> [!NOTE]
+> Background reading: a 2023 peer-to-peer relay experiment, now unmaintained. You don't need it to build a client; for a relay today, see [Relay software](Relay-Implementations).
 
-## Quick Start
+hyper-nostr was an experiment in running a Nostr relay without a server. Each user ran a local relay, and the relays shared events peer to peer over a Hyperswarm "topic". The last commit to [Ruulul/hyper-nostr](https://github.com/Ruulul/hyper-nostr) is from May 2023 (last push January 2024), and the npm package is at 1.8.3 (May 2023). It predates the NIPs that merged into NIP-01 and later relay changes, so don't use it for anything new.
 
-```bash
-npx hyper-nostr 3338 nostr
-```
+## 💡 How it worked
 
-Where 3338 is the port
-and nostr is the topic
+- **Local relay, shared storage.** `hyper-nostr [port [...topics]]` started a WebSocket relay at `ws://localhost:<port>/<topic>`. Everyone on the same topic joined one swarm and synced a shared database.
+- **Stack:** [Hyperswarm](https://github.com/holepunchto/hyperswarm) for peer discovery, [hyperdeebee](https://github.com/Telios-org/hyperdeebee) (a MongoDB-like store on Hypercore) for events, and [hyper-sdk](https://github.com/RangerMauve/hyper-sdk) to manage cores.
+- **Supported (per its README):** NIP-01, 02, 11, 12, 16, 20 and 45. NIP-12/16/20 are now part of NIP-01.
+- **JS API:** `createSwarm(sdk, topic)` returned `sendEvent`, `queryEvents` and the live subscription map.
 
-## Output
+The original quick start was `npx hyper-nostr 3338 nostr`, with clients connecting to `ws://localhost:3338/nostr`. It is kept here for reference and has not been tested in 2026.
 
-You will get ED25519 your public key
-`your key is 31e43770940ca86`
+## 🧱 What to use today
 
-## Testing
+- **A relay on your own machine in one command:** `nak serve` ([nak](NAK)) or `npx fonstr` ([fonstr](fonstr)).
+- **Several relays kept in sync:** [NIP-77](https://github.com/nostr-protocol/nips/blob/master/77.md) negentropy, with `strfry sync` or `nak sync` ([Run a relay](Tutorials)).
+- **Only your network's notes:** a web-of-trust relay ([Social graph](Social-Graph#-web-of-trust)).
 
-```bash
-echo '["REQ", "hyper", {}]' | websocat -n --ping-interval 20  ws://localhost:3338/nostr
-```
-Uses [[Websocat]]
+---
 
-Displays a stream of events
-
-## Installation
-
-To start using Hyper-Nostr Relay, follow these steps:
-
-1. Install the package: `npm -g hyper-nostr`
-2. Run the relay: `hyper-nostr [port [...starting topics]]` (default port: 3000)
-3. Add your relay to your Nostr client: `ws://localhost:[port]/[topic]` (replace `[port]` and `[topic]` with your desired values)
-4. The setup is complete!
-
-
-## About
-
-Hyper-Nostr Relay is a powerful tool that behaves as a public relay for the Nostr network. It enables users to send and receive notes from their peers through a distributed and synchronized storage system.
-
-The relay utilizes the following technologies:
-
-- [Hyperswarm](https://github.com/holepunchto/hyperswarm): A decentralized network for peer discovery and communication.
-- [Hyperbeedee](https://github.com/Telios-org/hyperdeebee): A database loosely based on MongoDB.
-
-Additionally, the project leverages the [Hyper SDK](https://github.com/rangermauve/hyper-sdk) to abstract the management of hyperswarm and cores.
-
-
-## NIPs Implemented
-
-Hyper-Nostr Relay supports several Nostr Improvement Proposals (NIPs):
-
-- [x] NIP-01 (mandatory Nostr implementation)
-- [x] NIP-02 (contact lists)
-- [ ] NIP-04 (direct messages)
-- [ ] NIP-09 (event deletion)
-- [x] NIP-11 (relay information)
-- [x] NIP-12 (generic tag queries)
-- [x] NIP-16 (event treatment)
-- [x] NIP-20 (command results)
-- [ ] NIP-33 (parametrized replaceable events)
-- [x] NIP-45 (event counts)
-- [ ] NIP-50 (search)
-
-## Code API
-
-To interact with the Hyper-Nostr Relay programmatically, use the following code:
-
-```js
-import * as SDK from 'hyper-sdk'
-import createSwarm from 'hyper-nostr'
-import goodbye from 'graceful-goodbye'
-
-const yourStorageFolder = '.hyper-nostr-relay' // set to false to not persist
-const theTopic = 'nostr'
-
-const sdk = SDK.create({
-    storage: yourStorageFolder
-})
-goodbye(_ => sdk.close())
-
-const { 
-    subs, // a Map<subscriptionId: string, { filters: Filter[], socket: WebSocket }> object
-    sendEvent, // (event: Event, kind: 'regular' | 'replaceable' | 'ephemeral', socket?: WebSocket) => document: Object | Error; to send a Nostr Event to the peers and the local database. Optionally pass in the socket of the sender to filter them out in the broadcast
-    queryEvents, // (filters: Filter[]) => Promise<Event[]>; to query the database for the events that match the list of filters 
-    update, // () => Promise<void>; to await the database to update, syncing with the connected peers
-} = await createSwarm(sdk, theTopic)
-```
-
-## Nostr Version of hypercore
-
-https://github.com/blakejakopovic/hypercore-crypto/commit/669cfdfded913f290ce13b87556f484ab58adc46
+**← [nosgraph](nosgraph)** &nbsp;·&nbsp; **Next: [Glossary →](Glossary)**

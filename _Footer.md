@@ -1,7 +1,1 @@
----
-<div align="center">
-  <hr>
-  <p>
-    <em>Thank you for visiting our project's wiki! We hope you found the information useful. If you have any questions or suggestions, please feel free to <a href="https://github.com/nostrcg/devguide/issues">open an issue</a> or <a href="https://github.com/nostrcg/devguide/pulls">submit a pull request</a>. We appreciate your contribution and support!</em>
-  </p>
-</div>
+<sub>**Nostr Developer Guide** · maintained by the [W3C Nostr Community Group](https://www.w3.org/community/nostr/) (a Community Group work, not a W3C Standard) · last reviewed 22 October 2026 · [report a problem](https://github.com/nostrcg/devguide/issues) · [guide site](https://nostrcg.github.io/devguide/)</sub>
