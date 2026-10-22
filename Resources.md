@@ -25,7 +25,7 @@ Where the specs live, where to look things up, and where developers talk. Every 
 
 ## Library docs
 
-[nostr-tools](https://jsr.io/@nostr/tools/doc) · [applesauce](https://applesauce.build) · [welshman](https://welshman.coracle.social) · [Nostrify](https://nostrify.dev) · [NDK (JS)](https://nostr-dev-kit.github.io/ndk/) · [Nostr Dev Kit (Rust and bindings)](https://nostrdevkit.org) · [nostr-php](https://nostr-php.dev)
+[nostr-tools](https://jsr.io/@nostr/tools/doc) · [applesauce](https://applesauce.build) · [welshman](https://welshman.coracle.social) · [Nostrify](https://nostrify.dev) · [NDK (JS)](https://nostr-dev-kit.github.io/ndk/) · [Nostr Dev Kit (Rust and bindings)](https://doc.nostrdevkit.org) · [nostr-php](https://nostr-php.dev)
 
 ## Guides
 

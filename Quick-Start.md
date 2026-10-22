@@ -167,7 +167,7 @@ The API is still marked alpha and changes between minor versions, so pin the ver
 
 <br>
 
-- **Rust:** `cargo add nostr-sdk`, then follow the book at [nostrdevkit.org](https://nostrdevkit.org) (the project formerly called rust-nostr).
+- **Rust:** `cargo add nostr-sdk`, then follow the book at [doc.nostrdevkit.org](https://doc.nostrdevkit.org) (the project formerly called rust-nostr).
 - **Go:** `go get fiatjaf.com/nostr@master` (the successor to the archived go-nostr).
 - **Kotlin / Android:** Quartz, `com.vitorpamplona.quartz:quartz:2.0.0` (released Oct 2026).
 - **Swift:** the Nostr Dev Kit Swift package, `nostrdevkit/nostr-sdk-swift`.

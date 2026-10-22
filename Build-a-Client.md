@@ -196,7 +196,7 @@ const onauth = t => signer.signEvent(t)
 const results = await Promise.allSettled(pool.publish(myRelays, replyEv, { onauth }))
 ```
 
-To load replies and reactions for a note, query `{ kinds: [1, 1111, 7, 6, 9735, 5], "#e": [note.id] }` plus `{ kinds: [1111], "#E": [note.id] }`. NIP-22 comments deeper in a thread tag the root with uppercase `E`, and since August 2026 some clients reply to notes with kind 1111. Split the results by kind: replies, likes, reposts, zaps. Hide anything covered by a kind 5 deletion from the same author.
+To load replies and reactions for a note, query `{ kinds: [1, 1111, 7, 6, 9735, 5], "#e": [note.id] }` plus `{ kinds: [1111], "#E": [note.id] }`. NIP-22 comments deeper in a thread tag the root with uppercase `E`, and since August 2026 some clients reply to notes with kind 1111. Split the results by kind: replies, likes, reposts, zaps. Hide anything covered by a kind 5 deletion from the same author. That query only finds deletions of the note itself; for deleted replies, query `{ kinds: [5], "#e": replyIds }` too.
 
 ## 💡 What's next
 

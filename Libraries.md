@@ -11,11 +11,11 @@ One pick per language, then the alternatives worth knowing. Versions and status 
 | Language | Start with |
 |---|---|
 | **JavaScript / TS** | [nostr-tools](https://github.com/nbd-wtf/nostr-tools)<br><sub>docs: [jsr.io/@nostr/tools](https://jsr.io/@nostr/tools/doc)</sub> |
-| **Rust** | [nostr-sdk](https://crates.io/crates/nostr-sdk)<br><sub>docs: [nostrdevkit.org](https://nostrdevkit.org)</sub> |
+| **Rust** | [nostr-sdk](https://crates.io/crates/nostr-sdk)<br><sub>docs: [doc.nostrdevkit.org](https://doc.nostrdevkit.org)</sub> |
 | **Go** | [fiatjaf.com/nostr](https://pkg.go.dev/fiatjaf.com/nostr)<br><sub>docs: [pkg.go.dev](https://pkg.go.dev/fiatjaf.com/nostr)</sub> |
-| **Python** | [nostr-sdk](https://pypi.org/project/nostr-sdk/)<br><sub>docs: [nostrdevkit.org](https://nostrdevkit.org)</sub> |
+| **Python** | [nostr-sdk](https://pypi.org/project/nostr-sdk/)<br><sub>docs: [doc.nostrdevkit.org](https://doc.nostrdevkit.org)</sub> |
 | **Kotlin / Android** | [Quartz](https://github.com/vitorpamplona/quartz)<br><sub>docs: [README](https://github.com/vitorpamplona/quartz)</sub> |
-| **Swift / iOS** | [nostr-sdk-swift](https://github.com/nostrdevkit/nostr-sdk-swift)<br><sub>docs: [nostrdevkit.org](https://nostrdevkit.org)</sub> |
+| **Swift / iOS** | [nostr-sdk-swift](https://github.com/nostrdevkit/nostr-sdk-swift)<br><sub>docs: [doc.nostrdevkit.org](https://doc.nostrdevkit.org)</sub> |
 | **Dart / Flutter** | [ndk](https://github.com/relaystr/ndk)<br><sub>docs: [README](https://github.com/relaystr/ndk)</sub> |
 
 ```bash
@@ -123,7 +123,7 @@ All published from [nostrdevkit/nostr-sdk-ffi](https://github.com/nostrdevkit/no
 | C# / F# | [NNostr](https://github.com/Kukks/NNostr) · `Nostr.Sdk` · [Nostra](https://github.com/lontivero/Nostra) | 🟢 |
 | PHP | [nostr-php](https://github.com/nostrver-se/nostr-php) (Composer: `swentel/nostr-php`) | 🟢 |
 | Ruby | [nostr_ruby](https://github.com/dtonon/nostr-ruby) | 🟢 |
-| C | [libnostr-c](https://github.com/privkeyio/libnostr-c) · [noscrypt](https://github.com/VnUgE/noscrypt) (crypto only) | 🟢 · 🟡 |
+| C | [libnostr-c](https://github.com/privkeyio/libnostr-c) · [noscrypt](https://github.com/VnUgE/noscrypt) (crypto only) | 🟢 |
 | Perl | [Net::Nostr](https://metacpan.org/pod/Net::Nostr) | 🟢 |
 | Zig, Haskell, Elixir | [zig-nostr](https://github.com/zig-nostr/nostr) · [nostr.hs](https://github.com/delirehberi/nostr.hs) · [nostr-elixir](https://github.com/nostrdevkit/nostr-elixir) | 🟢 small |
 
